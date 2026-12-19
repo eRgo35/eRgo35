@@ -1,12 +1,12 @@
 {
   "created": 2017,
   "uptime_years": 9,
-  "repos": 125,
-  "private": 43,
+  "repos": 126,
+  "private": 44,
   "releases": {
     "okiro": "v1.0.0",
     "lyra": "v0.21.0",
-    "notae": "v0.22.1",
+    "notae": "v0.23.1",
     "comma": "v0.5.1",
     "ti": "v1.7.0",
     "ltx": "v0.2.0",
