@@ -5,10 +5,10 @@
   "private": 44,
   "releases": {
     "okiro": "v1.0.0",
-    "lyra": "v0.21.0",
-    "notae": "v0.24.3",
-    "comma": "v0.5.1",
-    "ti": "v1.7.0",
+    "lyra": "v0.21.1",
+    "notae": "v0.25.0",
+    "comma": "v0.5.2",
+    "ti": "v1.7.1",
     "ltx": "v0.2.0",
     "graduale-romanum": "v2.1"
   }
