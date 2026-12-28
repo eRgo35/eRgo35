@@ -277,7 +277,7 @@ def header(theme: str, st: dict) -> str:
     d.add(text(40, 184, [("JavaScript @ QNT", t["text"]), (" by day · ", t["muted"]),
                          ("Rust", t["orange"]), (" after hours", t["muted"])],
                size=24, style=anim("up", .45, t0 + .12)))
-    d.add(text(40, 222, [("MEng · Silesian University of Technology", t["muted"])],
+    d.add(text(40, 222, [("BEng · Silesian University of Technology", t["muted"])],
                size=S, style=anim("in", .4, t0 + .3)))
     d.add(text(40, 250, [(f"on GitHub since {created} · {public} public repos", t["muted"])],
                size=S, style=anim("in", .4, t0 + .38)))
@@ -289,7 +289,7 @@ def header(theme: str, st: dict) -> str:
     H = py + 30
 
     label = (f"Michał Czyż. JavaScript at QNT by day, Rust after hours. "
-             f"MEng, Silesian University of Technology. On GitHub since {created}, {public} public repos.")
+             f"BEng, Silesian University of Technology. On GitHub since {created}, {public} public repos.")
     return window(t, H, "~ — zsh", "\n".join(d.parts), d.frames, label)
 
 

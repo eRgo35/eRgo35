@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="images/header-light.svg" />
-    <img width="822" alt="Michał Czyż. JavaScript at QNT by day, Rust after hours. MEng, Silesian University of Technology." src="images/header-light.svg" />
+    <img width="822" alt="Michał Czyż. JavaScript at QNT by day, Rust after hours. BEng, Silesian University of Technology." src="images/header-light.svg" />
   </picture>
 </div>
 
