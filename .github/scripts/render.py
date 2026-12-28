@@ -301,11 +301,12 @@ def header(theme: str, st: dict) -> str:
 RUST = [
     ("okiro", "remote wake, manage, shut down"),
     ("lyra", "discord music bot"),
-    ("notae", "sheet-music library, android"),
+    ("notae", "sheet-music library, android + web"),
     ("comma", "shell commands from claude"),
     ("ti", "terminal timer"),
     ("ltx", "latex project cli"),
 ]
+ANDROID = [("gato", "pixel cat buddy")]
 MUSIC = [("graduale-romanum", "gregorian chant in lilypond")]
 
 
@@ -314,6 +315,8 @@ def tree_rows(t: dict, st: dict) -> list[tuple]:
     rel = st.get("releases", {})
     rows = [("dir", "rust/", t["orange"], "", "")]
     rows += [("leaf", n, t["text"], rel.get(n, ""), desc) for n, desc in RUST]
+    rows += [("dir", "android/", t["amber"], "", "")]
+    rows += [("leaf", n, t["text"], rel.get(n, ""), desc) for n, desc in ANDROID]
     rows += [("dir", "music/", t["purple"], "", "")]
     rows += [("leaf", n, t["text"], rel.get(n, ""), desc) for n, desc in MUSIC]
     rows += [
@@ -369,7 +372,7 @@ def tree(theme: str, st: dict) -> str:
         if kind == "dir":
             parts.append(f"{name}{' ' + desc if desc else ''}")
         else:
-            parts.append(f"{name} {ver}: {desc}".replace("  ", " "))
+            parts.append(f"{name}{' ' + ver if ver else ''}: {desc}")
     label = "tree ~/after-hours: " + "; ".join(parts) + "."
     return window(t, H, "~/after-hours — zsh", "\n".join(d.parts), d.frames, label)
 
